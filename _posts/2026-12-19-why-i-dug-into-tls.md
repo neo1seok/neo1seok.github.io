@@ -3,6 +3,9 @@ title: "자리를 못 잡던 개발자가 TLS를 판 이유"
 date: 2026-12-19 09:00:00 +0900
 categories: [현장 기록, TLS]
 tags: [tls, mbedtls, 보안칩, private-key]
+image:
+  path: /assets/img/posts/pqc-bridge-to-standard.jpg
+  alt: 밤늦게 화면 속 구조를 하나씩 들여다보는 개발자
 ---
 직접 찍은 hex 로그가 길게 늘어져 있었다. 패킷의 해시값, 개인키로 만든 서명값, 키 확장으로 뽑아낸 값. 하나를 골라 외부 계산 프로그램에 넣고 다시 연산해 본다. 로그의 값과 맞으면 다음 값으로 넘어가고, 안 맞으면 처음부터 다시 본다. 2016~17년쯤, 나는 TLS 1.2를 그렇게 공부했다.
 
