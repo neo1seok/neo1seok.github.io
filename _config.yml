@@ -16,7 +16,7 @@ timezone: Asia/Seoul
 
 title: neo1seok # the main title
 
-tagline: PKI · HSM · PQC 실무 노트 # it will display as the subtitle
+tagline: PQC 보안 아키텍트의 현장 노트 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   인증서·서명 키·HSM·양자내성암호(PQC) 전환을 실무 관점에서 정리하는 보안 블로그.
@@ -42,7 +42,7 @@ social:
     - https://github.com/neo1seok
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://www.linkedin.com/in/wonseok-shin-26935b96/
 
 # Site Verification Settings
 webmaster_verifications:

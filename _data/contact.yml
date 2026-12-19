@@ -3,6 +3,10 @@
 - type: github
   icon: "fab fa-github"
 
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/wonseok-shin-26935b96/"
+
 - type: rss
   icon: "fas fa-rss"
   noblank: true
