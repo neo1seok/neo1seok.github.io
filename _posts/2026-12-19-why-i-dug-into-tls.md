@@ -1,5 +1,5 @@
 ---
-title: "자리를 못 잡던 개발자가 TLS를 판 이유"
+title: "01. 자리를 못 잡던 개발자가 TLS를 판 이유"
 date: 2026-12-19 09:00:00 +0900
 categories: [현장 기록, TLS]
 tags: [tls, mbedtls, 보안칩, private-key]
