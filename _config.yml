@@ -14,9 +14,9 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: 신원석의 PQC 노트 # the main title
+title: 신원석의 보안 설계 노트 # the main title
 
-tagline: PQC 보안 아키텍트의 현장 기록 # it will display as the subtitle
+tagline: TLS·인증서에서 PQC 전환까지, 현장 기록 # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   인증서·서명 키·HSM·양자내성암호(PQC) 전환을 실무 관점에서 정리하는 보안 블로그.
