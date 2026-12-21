@@ -1,5 +1,5 @@
 ---
-title: "02. 양자 과제 3년, 표준 없이 PQC 인증서를 짜다"
+title: "02. 양자 과제 3년, 표준 없이 PQC 인증서를 설계하다"
 date: 2026-12-19 09:10:00 +0900
 categories: [현장 기록, PQC]
 tags: [pqc, ml-dsa, ml-kem, tls, x509]
