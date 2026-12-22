@@ -4,8 +4,8 @@ date: 2026-12-19 09:10:00 +0900
 categories: [현장 기록, PQC]
 tags: [pqc, ml-dsa, ml-kem, tls, x509]
 image:
-  path: /assets/img/posts/hybrid-pqc-x509-blueprint.jpg
-  alt: 하이브리드 PQC X.509 인증서 설계도
+  path: /assets/img/posts/pqc-cert-asn1-before-after.jpg
+  alt: 1·2차 인증서는 RSA 옆에 PQC를 덧붙였고, 3차 인증서는 본래 자리에 PQC와 ECC를 넣었다
 ---
 TLS로 회사에 자리를 잡은 이후 이런저런 프로젝트를 했고, 심지어 과제에도 참여하게 되었다. 그중 가장 길게, 3년 동안 이어진 것이 양자내성암호 시범 과제였다. 1차는 이어받았고, 2차는 옮겼고, 3차에 가서야 인증서를 내 손으로 다시 짰다. 그 3년 내내 PQC 인증서에는 따를 표준이 없었다. 그때마다 기댈 수 있었던 건 TLS 패킷과 ASN.1 구조를 하나씩 뜯어보던 경험이었다.
 

@@ -4,8 +4,8 @@ date: 2026-12-22 09:10:00 +0900
 categories: [현장 기록, PQC]
 tags: [pqc, ml-dsa, ml-kem, kem, signature]
 image:
-  path: /assets/img/posts/signature-vs-kem-shared-key.jpg
-  alt: 서명 도장 대신 KEM 캡슐로 공유키를 나누는 두 장비
+  path: /assets/img/posts/signature-not-key-exchange.jpg
+  alt: 서명은 키 교환이 아니다. 서명은 상대를 확인하고, 공유키는 KEM으로 나눈다
 ---
 2022년 봄, 양자내성암호 과제를 함께 하던 협력사에서 메일이 한 통 왔다. 협력사 장비는 장비끼리 주고받는 명령 메시지를 ARIA로 암호화하고 있었는데, 보안칩으로 서로 인증한 뒤, PQC 개인키와 공개키로 공유키를 만들어 그 ARIA 키로 쓰고 싶다고 했다.
 

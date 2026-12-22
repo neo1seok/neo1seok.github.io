@@ -4,8 +4,8 @@ date: 2026-12-22 09:20:00 +0900
 categories: [현장 기록, TLS]
 tags: [mbedtls, openssl, provider, pqc]
 image:
-  path: /assets/img/posts/mbedtls-to-openssl-provider.jpg
-  alt: 라이브러리를 뜯어 고치던 방식에서 보안칩 모듈을 끼워 넣는 방식으로
+  path: /assets/img/posts/fix-vs-swap-openssl-provider.jpg
+  alt: 고치지 말고 갈아끼운다. mbed TLS 소스 수정에서 OpenSSL 3.5 이상의 provider로
 ---
 2019년에는 내가 직접 TLS 라이브러리를 골랐다. 지금 누가 같은 걸 묻는다면 OpenSSL 3.5 이상을 권한다. 같은 일을 하는데 7년 사이에 정반대의 답을 하게 된 셈이다. 그 사이에 무엇이 바뀌었는지 적어 본다.
 
